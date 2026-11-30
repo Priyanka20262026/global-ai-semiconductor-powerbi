@@ -73,6 +73,11 @@ Because all 10,000 records share a single granularity (one row per unique `facil
 
 ---
 
+## Transferability to Specialty Semiconductor Sectors (MEMS & Photonics)
+While this dataset models AI logic and memory manufacturing, the underlying Power BI architecture—tracking **wafer capacity, capacity utilization, die yield, defect density, equipment lead times, and packaging backlogs**—is directly transferable to specialty semiconductor environments, including **MEMS (Micro-Electro-Mechanical Systems)** and **Silicon Photonics** foundries.
+
+---
+
 ## How to Use This Project
 1. Download `dashboard/Global_AI_Semiconductor_Supply_Chain.pbix`.
 2. Open the file in **Microsoft Power BI Desktop**.
