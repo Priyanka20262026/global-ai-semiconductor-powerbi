@@ -1,4 +1,4 @@
-# Global AI Semiconductor (MEMS, PHOTONICS) Supply Chain Telemetry — Power BI Dashboard (2026)
+# Global AI Semiconductor (MEMS, PHOTONICS, DATA CENTER) Supply Chain Telemetry — Power BI Dashboard (2026)
 
 ## Project Overview
 An interactive, two-page Power BI executive dashboard analyzing **10,000 global semiconductor manufacturing facilities** across 9 countries and 10 major companies in the 2026 AI chip supply chain. The report evaluates wafer production capacity, manufacturing yield, High-Bandwidth Memory (HBM) adoption, advanced packaging bottlenecks, lithography equipment lead times, and geopolitical supply chain vulnerability.
